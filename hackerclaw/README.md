@@ -1,10 +1,10 @@
 <div align="center">
 
-<img src="assets/logo.png" alt="PentesterFlow" width="520" />
+<img src="assets/hackerclaw-logo.webp" alt="hackerclaw" width="260" />
 
 ### Human-in-the-loop Agentic AI CLI for penetration testers and bug hunters.
 
-PentesterFlow helps security engineers move through recon, enumeration,
+HackerClaw helps security engineers move through recon, enumeration,
 validation, evidence collection, and reporting while keeping the analyst in
 control.
 
