@@ -23,9 +23,9 @@ control.
 ---
 
 ```console
-$ pentesterflow
+$ hackerclaw
 ╭────────────────────────────────────────────────╮
-│  PentesterFlow                                 │
+│   Hackerclaw                                 │
 │  local agent · tools ready · analyst approved  │
 ╰────────────────────────────────────────────────╯
 
