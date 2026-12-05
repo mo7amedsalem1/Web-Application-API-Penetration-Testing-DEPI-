@@ -45,7 +45,7 @@ $ hackerclaw
 
 ## Overview
 
-PentesterFlow is an open-source terminal assistant designed specifically for
+Hackerclaw  is an open-source terminal assistant designed specifically for
 authorized offensive-security work. It connects to local or hosted LLMs, plans
 against a scoped target, uses real pentesting tools, asks for approval before
 sensitive actions, remembers useful lessons across sessions, and writes
@@ -64,13 +64,13 @@ It is built around three ideas:
 > agent can run shell commands, make HTTP requests, edit files, and process
 > captured traffic after approval.
 
-## Why PentesterFlow
+## Why Hackerclaw 
 
 Current agentic AI systems often struggle with security-specific workflows,
 hallucinated findings, weak context retention, poor tool integration, and limited
 auditability. PentesterFlow addresses those gaps with:
 
-| Challenge | PentesterFlow approach |
+| Challenge | Hackerclaw  approach |
 |---|---|
 | Generic AI workflows | Built-in pentest skills for recon, web vulns, SSRF, SSTI, JWT, GraphQL, race, takeover, Supabase, and deserialization. |
 | Hallucinated findings | `confirm_finding` should be used only after reproduction with request/response evidence. |
